@@ -40,5 +40,5 @@ final-year CSE student at CMR University, bengaluru. solo dev, building in publi
 
 
 <div align="center">
-  <sub>building in public · 2027 batch · always shipping something</sub>
+  <sub>building in public · always shipping something</sub>
 </div>
